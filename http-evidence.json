@@ -1,0 +1,1184 @@
+{
+  "actions": {
+    "base-0-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "base-0-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 0,
+        "version": 1,
+        "variant": "base"
+      },
+      "http": 422,
+      "body": {
+        "error": "Число проб вне диапазона"
+      },
+      "ui": "Число проб вне диапазона",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№3 POST /api/batch\n{\"samples\":0,\"version\":1,\"variant\":\"base\"}\nHTTP 422\n{\n  \"error\": \"Число проб вне диапазона\"\n}"
+    },
+    "base-0-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№4 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "base-1-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№5 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "base-1-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 1,
+        "version": 1,
+        "variant": "base"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 1 из 3; версия 2.",
+      "trace": "№6 POST /api/batch\n{\"samples\":1,\"version\":1,\"variant\":\"base\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 1,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "base-1-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 1 из 3; версия 2.",
+      "trace": "№7 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 1,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "base-3-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№8 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "base-3-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 3,
+        "version": 1,
+        "variant": "base"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 3,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 3 из 3; версия 2.",
+      "trace": "№9 POST /api/batch\n{\"samples\":3,\"version\":1,\"variant\":\"base\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 3,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "base-3-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 3,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 3 из 3; версия 2.",
+      "trace": "№10 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 3,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "base-4-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№11 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "base-4-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 4,
+        "version": 1,
+        "variant": "base"
+      },
+      "http": 422,
+      "body": {
+        "error": "Число проб вне диапазона"
+      },
+      "ui": "Число проб вне диапазона",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№12 POST /api/batch\n{\"samples\":4,\"version\":1,\"variant\":\"base\"}\nHTTP 422\n{\n  \"error\": \"Число проб вне диапазона\"\n}"
+    },
+    "base-4-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№13 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "candidate-0-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "candidate-0-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 0,
+        "version": 1,
+        "variant": "candidate"
+      },
+      "http": 422,
+      "body": {
+        "error": "Число проб вне диапазона"
+      },
+      "ui": "Число проб вне диапазона",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№3 POST /api/batch\n{\"samples\":0,\"version\":1,\"variant\":\"candidate\"}\nHTTP 422\n{\n  \"error\": \"Число проб вне диапазона\"\n}"
+    },
+    "candidate-0-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№4 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "candidate-1-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№5 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "candidate-1-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 1,
+        "version": 1,
+        "variant": "candidate"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 1 из 3; версия 2.",
+      "trace": "№6 POST /api/batch\n{\"samples\":1,\"version\":1,\"variant\":\"candidate\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 1,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "candidate-1-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 1 из 3; версия 2.",
+      "trace": "№7 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 1,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "candidate-3-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№8 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "candidate-3-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 3,
+        "version": 1,
+        "variant": "candidate"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 3,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 3 из 3; версия 2.",
+      "trace": "№9 POST /api/batch\n{\"samples\":3,\"version\":1,\"variant\":\"candidate\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 3,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "candidate-3-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 3,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 3 из 3; версия 2.",
+      "trace": "№10 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 3,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "candidate-4-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№11 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "candidate-4-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 4,
+        "version": 1,
+        "variant": "candidate"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 4,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 4 из 3; версия 2.",
+      "trace": "№12 POST /api/batch\n{\"samples\":4,\"version\":1,\"variant\":\"candidate\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 4,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "candidate-4-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 4,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 4 из 3; версия 2.",
+      "trace": "№13 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 4,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "duo-base-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "duo-base-A-initial": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№3 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "duo-base-B-initial": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "duo-base-A-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 2,
+        "version": 1,
+        "variant": "base"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 2,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 2 из 3; версия 2.",
+      "trace": "№4 POST /api/batch\n{\"samples\":2,\"version\":1,\"variant\":\"base\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 2,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "duo-base-B-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 1,
+        "version": 1,
+        "variant": "base"
+      },
+      "http": 409,
+      "body": {
+        "error": "Версия устарела",
+        "currentVersion": 2
+      },
+      "ui": "Версия устарела",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№3 POST /api/batch\n{\"samples\":1,\"version\":1,\"variant\":\"base\"}\nHTTP 409\n{\n  \"error\": \"Версия устарела\",\n  \"currentVersion\": 2\n}"
+    },
+    "duo-base-B-read": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 2,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 2 из 3; версия 2.",
+      "trace": "№4 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 2,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "duo-base-B-repeat": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 1,
+        "version": 2,
+        "variant": "base"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 3
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 1 из 3; версия 3.",
+      "trace": "№5 POST /api/batch\n{\"samples\":1,\"version\":2,\"variant\":\"base\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 1,\n  \"status\": \"принято\",\n  \"version\": 3\n}"
+    },
+    "duo-base-final": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 3
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 1 из 3; версия 3.",
+      "trace": "№5 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 1,\n  \"status\": \"принято\",\n  \"version\": 3\n}"
+    },
+    "duo-candidate-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "duo-candidate-A-initial": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№3 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "duo-candidate-B-initial": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "duo-candidate-A-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 2,
+        "version": 1,
+        "variant": "candidate"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 2,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 2 из 3; версия 2.",
+      "trace": "№4 POST /api/batch\n{\"samples\":2,\"version\":1,\"variant\":\"candidate\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 2,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "duo-candidate-B-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 1,
+        "version": 1,
+        "variant": "candidate"
+      },
+      "http": 409,
+      "body": {
+        "error": "Версия устарела",
+        "currentVersion": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№3 POST /api/batch\n{\"samples\":1,\"version\":1,\"variant\":\"candidate\"}\nHTTP 409\n{\n  \"error\": \"Версия устарела\",\n  \"currentVersion\": 2\n}"
+    },
+    "duo-candidate-B-read": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 2,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 2 из 3; версия 2.",
+      "trace": "№4 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 2,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "duo-candidate-B-repeat": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 1,
+        "version": 2,
+        "variant": "candidate"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 3
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 1 из 3; версия 3.",
+      "trace": "№5 POST /api/batch\n{\"samples\":1,\"version\":2,\"variant\":\"candidate\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 1,\n  \"status\": \"принято\",\n  \"version\": 3\n}"
+    },
+    "duo-candidate-final": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 3
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 1 из 3; версия 3.",
+      "trace": "№5 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 1,\n  \"status\": \"принято\",\n  \"version\": 3\n}"
+    },
+    "compare-A-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "compare-A-A-initial": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№3 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "compare-A-B-initial": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "compare-A-A-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 2,
+        "version": 1,
+        "variant": "ui"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 2,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 2 из 3; версия 2.",
+      "trace": "№4 POST /api/batch\n{\"samples\":2,\"version\":1,\"variant\":\"ui\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 2,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "compare-A-B-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 1,
+        "version": 1,
+        "variant": "ui"
+      },
+      "http": 409,
+      "body": {
+        "error": "Версия устарела",
+        "currentVersion": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№3 POST /api/batch\n{\"samples\":1,\"version\":1,\"variant\":\"ui\"}\nHTTP 409\n{\n  \"error\": \"Версия устарела\",\n  \"currentVersion\": 2\n}"
+    },
+    "compare-A-B-read": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 2,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 2 из 3; версия 2.",
+      "trace": "№4 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 2,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "compare-B-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "compare-B-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 4,
+        "version": 1,
+        "variant": "api"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 4,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 4 из 3; версия 2.",
+      "trace": "№3 POST /api/batch\n{\"samples\":4,\"version\":1,\"variant\":\"api\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 4,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "compare-B-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 4,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 4 из 3; версия 2.",
+      "trace": "№4 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 4,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "compare-C-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "compare-C-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 2,
+        "version": 1,
+        "variant": "transport"
+      },
+      "http": 503,
+      "body": {
+        "error": "Сервис временно недоступен"
+      },
+      "ui": "Сервис временно недоступен",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№3 POST /api/batch\n{\"samples\":2,\"version\":1,\"variant\":\"transport\"}\nHTTP 503\n{\n  \"error\": \"Сервис временно недоступен\"\n}"
+    },
+    "compare-C-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№4 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "keyboard-base-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "keyboard-base-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 2,
+        "version": 1,
+        "variant": "base"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 2,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 2 из 3; версия 2.",
+      "trace": "№3 POST /api/batch\n{\"samples\":2,\"version\":1,\"variant\":\"base\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 2,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "keyboard-base-read": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 2,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 2 из 3; версия 2.",
+      "trace": "№4 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 2,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "keyboard-candidate-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "keyboard-candidate-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 2,
+        "version": 1,
+        "variant": "candidate"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 2,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 2 из 3; версия 2.",
+      "trace": "№3 POST /api/batch\n{\"samples\":2,\"version\":1,\"variant\":\"candidate\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 2,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "keyboard-candidate-read": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 2,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 2 из 3; версия 2.",
+      "trace": "№4 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 2,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "repeat-reset": {
+      "method": "POST",
+      "route": "/api/reset",
+      "request": {},
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Учебная база сброшена.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№2 POST /api/reset\n{}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "repeat-before": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: черновик; проб 0 из 3; версия 1.",
+      "trace": "№3 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 0,\n  \"status\": \"черновик\",\n  \"version\": 1\n}"
+    },
+    "repeat-post": {
+      "method": "POST",
+      "route": "/api/batch",
+      "request": {
+        "samples": 4,
+        "version": 1,
+        "variant": "candidate"
+      },
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 4,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Партия принята.",
+      "displayed": "Состояние при последнем чтении: принято; проб 4 из 3; версия 2.",
+      "trace": "№4 POST /api/batch\n{\"samples\":4,\"version\":1,\"variant\":\"candidate\"}\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 4,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    },
+    "repeat-get": {
+      "method": "GET",
+      "route": "/api/batch",
+      "request": null,
+      "http": 200,
+      "body": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 4,
+        "status": "принято",
+        "version": 2
+      },
+      "ui": "Запись прочитана.",
+      "displayed": "Состояние при последнем чтении: принято; проб 4 из 3; версия 2.",
+      "trace": "№5 GET /api/batch\nHTTP 200\n{\n  \"id\": \"W-31\",\n  \"room\": \"Северный водозабор\",\n  \"date\": \"2026-12-19\",\n  \"capacity\": 3,\n  \"samples\": 4,\n  \"status\": \"принято\",\n  \"version\": 2\n}"
+    }
+  },
+  "accessibility": {
+    "base": {
+      "firstTab": "samples",
+      "secondTab": "send",
+      "before": "refresh",
+      "after": "samples",
+      "control": "- spinbutton \"Количество проб\": \"2\"",
+      "labelFor": "samples"
+    },
+    "candidate": {
+      "firstTab": "samples",
+      "secondTab": "send",
+      "before": "refresh",
+      "after": "BODY",
+      "control": "- spinbutton: \"2\"",
+      "labelFor": null
+    }
+  },
+  "runAt": "2026-12-11T16:07:12.864Z"
+}
